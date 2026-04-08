@@ -1,0 +1,100 @@
+
+╔======================================================================╗
+║     DETAILED ANALYSIS REPORT - ROI DETECTION AND CLASSIFICATION      ║
+╚======================================================================╝
+
+Generated: 2026-03-21 17:21:33
+
+======================================================================
+📊 SUMMARY STATISTICS
+======================================================================
+
+Total Images Analyzed: 20
+  ├─ Healthy Predictions: 12 (60.0%)
+  └─ Diarrhoea Predictions: 8 (40.0%)
+
+Confidence Metrics:
+  ├─ Average Confidence: 0.9975
+  ├─ Min Confidence: 0.9915
+  ├─ Max Confidence: 0.9997
+  └─ Std Deviation: 0.0021
+
+ROI Measurements (Average):
+  ├─ ROI Width: 249 pixels
+  ├─ ROI Height: 156 pixels
+  ├─ ROI Area: 92473 pixels²
+  └─ ROI as % of Image: 0.80%
+
+======================================================================
+📋 DETAILED RESULTS (First 10 Images)
+======================================================================
+
+Image 1: IMG20251126163916_BURST008_64225530.jpg
+  Prediction: Healthy (Confidence: 0.9993)
+  Probabilities: Healthy=0.9993, Diarrhoea=0.0007
+  ROI Bbox: (1760, 791) → (1923, 880)
+  ROI Dimensions: 163×89 pixels
+  ROI Area: 14507 pixels² (0.16% of image)
+
+Image 2: IMG20260128094940_BURST010.jpg
+  Prediction: Healthy (Confidence: 0.9943)
+  Probabilities: Healthy=0.9943, Diarrhoea=0.0057
+  ROI Bbox: (1619, 1906) → (1809, 2063)
+  ROI Dimensions: 190×157 pixels
+  ROI Area: 29830 pixels² (0.25% of image)
+
+Image 3: IMG_20251101_091631455_BURST005.jpg
+  Prediction: Diarrhoea (Confidence: 0.9989)
+  Probabilities: Healthy=0.0011, Diarrhoea=0.9989
+  ROI Bbox: (834, 1696) → (985, 1823)
+  ROI Dimensions: 151×127 pixels
+  ROI Area: 19177 pixels² (0.20% of image)
+
+Image 4: IMG_20251113_145646262_BURST011.jpg
+  Prediction: Healthy (Confidence: 0.9975)
+  Probabilities: Healthy=0.9975, Diarrhoea=0.0025
+  ROI Bbox: (182, 658) → (240, 675)
+  ROI Dimensions: 58×17 pixels
+  ROI Area: 986 pixels² (0.01% of image)
+
+Image 5: IMG_20251113_123314245_BURST020.jpg
+  Prediction: Diarrhoea (Confidence: 0.9994)
+  Probabilities: Healthy=0.0006, Diarrhoea=0.9994
+  ROI Bbox: (598, 2394) → (914, 2663)
+  ROI Dimensions: 316×269 pixels
+  ROI Area: 85004 pixels² (0.90% of image)
+
+Image 6: IMG20251126163240_BURST011_64156413.jpg
+  Prediction: Diarrhoea (Confidence: 0.9985)
+  Probabilities: Healthy=0.0015, Diarrhoea=0.9985
+  ROI Bbox: (1810, 2003) → (2032, 2180)
+  ROI Dimensions: 222×177 pixels
+  ROI Area: 39294 pixels² (0.44% of image)
+
+Image 7: IMG_20251113_145524204_BURST016.jpg
+  Prediction: Diarrhoea (Confidence: 0.9966)
+  Probabilities: Healthy=0.0034, Diarrhoea=0.9966
+  ROI Bbox: (760, 1811) → (774, 1841)
+  ROI Dimensions: 14×30 pixels
+  ROI Area: 420 pixels² (0.00% of image)
+
+Image 8: IMG20260128094924_BURST000_COVER.jpg
+  Prediction: Healthy (Confidence: 0.9988)
+  Probabilities: Healthy=0.9988, Diarrhoea=0.0012
+  ROI Bbox: (2767, 419) → (2794, 431)
+  ROI Dimensions: 27×12 pixels
+  ROI Area: 324 pixels² (0.00% of image)
+
+Image 9: IMG20251126163431_BURST016_64157804.jpg
+  Prediction: Diarrhoea (Confidence: 0.9992)
+  Probabilities: Healthy=0.0008, Diarrhoea=0.9992
+  ROI Bbox: (1569, 1666) → (1795, 1785)
+  ROI Dimensions: 226×119 pixels
+  ROI Area: 26894 pixels² (0.30% of image)
+
+Image 10: IMG20251204162743_BURST011_64934151.jpg
+  Prediction: Diarrhoea (Confidence: 0.9955)
+  Probabilities: Healthy=0.0045, Diarrhoea=0.9955
+  ROI Bbox: (1536, 2154) → (1712, 2217)
+  ROI Dimensions: 176×63 pixels
+  ROI Area: 11088 pixels² (0.09% of image)
